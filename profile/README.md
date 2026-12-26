@@ -13,5 +13,5 @@ Instead of duplicating monolithic multi-gigabyte checkpoints in GPU VRAM, **Brez
 ### Ecosystem Links
 - **Registry & Catalog:** [brezhub.com](https://brezhub.com)
 - **SDK & Runtime Plugins:** [`github.com/brezhub/brez`](https://github.com/brezhub/brez) (`pip install brez-cli`)
-- **UCP-1 Certification & Green AI Benchmarks:** [brezhub.github.io/brez/cert](https://brezhub.github.io/brez/cert/) (`pip install brez-cert`)
+- **UCP-1 Certification & Green AI Benchmarks:** [brezhub.github.io/cert](https://brezhub.github.io/cert/) (`pip install brez-cert`)
 - **Hugging Face:** [huggingface.co/brezhub](https://huggingface.co/brezhub)
